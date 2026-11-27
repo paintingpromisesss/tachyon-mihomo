@@ -1,0 +1,46 @@
+name: Build Mihomo rules
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 */6 * * *'
+  push:
+    branches: [main]
+    paths: ['build.py', 'tests/**', '.github/workflows/build.yml']
+permissions:
+  contents: write
+concurrency:
+  group: publish-rules
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run converter tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Install verified Mihomo
+        run: |
+          set -eu
+          curl --fail --location --retry 3 --max-time 180 -o mihomo.gz https://github.com/MetaCubeX/mihomo/releases/download/v1.19.32/mihomo-linux-amd64-compatible-v1.19.32.gz
+          echo 'ba3ce607747a07f948fc35780e108a4a7c7f552a38b9bd4d115f313ebcb89c20  mihomo.gz' | sha256sum -c -
+          gzip -d mihomo.gz
+          chmod +x mihomo
+          ./mihomo -v
+      - name: Build and validate complete catalog
+        run: python3 build.py --repo "$GITHUB_REPOSITORY" --mihomo ./mihomo
+      - name: Publish snapshot
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_INDEX_FILE="$(mktemp -u)"
+          git --work-tree="$PWD/dist" add --all
+          tree=$(git write-tree)
+          old=$(git ls-remote origin refs/heads/generated | cut -f1)
+          if [ -n "$old" ]; then
+            git fetch origin refs/heads/generated
+            if [ "$(git rev-parse FETCH_HEAD^{tree})" = "$tree" ]; then exit 0; fi
+          fi
+          commit=$(printf '%s\n' 'Update compiled Tachyon rule sets' | git commit-tree "$tree")
+          git push --force-with-lease="refs/heads/generated:$old" origin "$commit:refs/heads/generated"
