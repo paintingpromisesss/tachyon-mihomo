@@ -12,3 +12,9 @@ class ConversionTest(unittest.TestCase):
     def test_empty(self):
         with self.assertRaises(ValueError):
             convert({"version":3,"rules":[]})
+
+    def test_regex_commas(self):
+        pattern = r"^speed\.(coe|open)\.ad\.[a-z]{2,6}\.prod\.hosts\.ooklaserver\.net$"
+        self.assertEqual(convert({"version":3,"rules":[{"domain_regex":[pattern]}]})["classical"],["DOMAIN-REGEX,"+pattern])
+        with self.assertRaises(ValueError):
+            convert({"version":3,"rules":[{"domain_keyword":["bad,keyword"]}]})

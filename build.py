@@ -46,8 +46,9 @@ def convert(source):
                         raise ValueError(f"Unsupported domain syntax: {value!r}")
                     result["domain"].add(("+." if field == "domain_suffix" else "") + value.lower())
                 else:
-                    if "," in value:
-                        raise ValueError(f"Unsupported comma in classical rule: {value!r}")
+                    if field == "domain_keyword" and "," in value:
+                        raise ValueError(f"Unsupported comma in domain keyword: {value!r}")
+                    # Mihomo rejoins comma-separated DOMAIN-REGEX payloads.
                     prefix = "DOMAIN-KEYWORD" if field == "domain_keyword" else "DOMAIN-REGEX"
                     result["classical"].add(f"{prefix},{value}")
     if not any(result.values()):
