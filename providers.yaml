@@ -1,0 +1,1669 @@
+{
+  "rule-providers": {
+    "russia_inside-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/russia_inside-domain.mrs",
+      "path": "./ruleset/tachyon/russia_inside-domain.mrs"
+    },
+    "russia_inside-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/russia_inside-classical.txt",
+      "path": "./ruleset/tachyon/russia_inside-classical.txt"
+    },
+    "geoblock-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geoblock-domain.mrs",
+      "path": "./ruleset/tachyon/geoblock-domain.mrs"
+    },
+    "geoblock-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geoblock-classical.txt",
+      "path": "./ruleset/tachyon/geoblock-classical.txt"
+    },
+    "block-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/block-domain.mrs",
+      "path": "./ruleset/tachyon/block-domain.mrs"
+    },
+    "ru_blocked-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_blocked-domain.mrs",
+      "path": "./ruleset/tachyon/ru_blocked-domain.mrs"
+    },
+    "ru_blocked_all-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_blocked_all-domain.mrs",
+      "path": "./ruleset/tachyon/ru_blocked_all-domain.mrs"
+    },
+    "antifilter-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/antifilter-domain.mrs",
+      "path": "./ruleset/tachyon/antifilter-domain.mrs"
+    },
+    "refilter-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/refilter-domain.mrs",
+      "path": "./ruleset/tachyon/refilter-domain.mrs"
+    },
+    "russia_outside-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/russia_outside-domain.mrs",
+      "path": "./ruleset/tachyon/russia_outside-domain.mrs"
+    },
+    "ukraine_inside-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ukraine_inside-domain.mrs",
+      "path": "./ruleset/tachyon/ukraine_inside-domain.mrs"
+    },
+    "belarus_inside-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/belarus_inside-domain.mrs",
+      "path": "./ruleset/tachyon/belarus_inside-domain.mrs"
+    },
+    "ru_whitelist-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_whitelist-domain.mrs",
+      "path": "./ruleset/tachyon/ru_whitelist-domain.mrs"
+    },
+    "ru_whitelist-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_whitelist-classical.txt",
+      "path": "./ruleset/tachyon/ru_whitelist-classical.txt"
+    },
+    "ru_domains-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_domains-domain.mrs",
+      "path": "./ruleset/tachyon/ru_domains-domain.mrs"
+    },
+    "ru_only_inside-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ru_only_inside-domain.mrs",
+      "path": "./ruleset/tachyon/ru_only_inside-domain.mrs"
+    },
+    "push-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/push-domain.mrs",
+      "path": "./ruleset/tachyon/push-domain.mrs"
+    },
+    "steam_cdn-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/steam_cdn-domain.mrs",
+      "path": "./ruleset/tachyon/steam_cdn-domain.mrs"
+    },
+    "consoles_cdn-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/consoles_cdn-domain.mrs",
+      "path": "./ruleset/tachyon/consoles_cdn-domain.mrs"
+    },
+    "captive_ntp_stun-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/captive_ntp_stun-domain.mrs",
+      "path": "./ruleset/tachyon/captive_ntp_stun-domain.mrs"
+    },
+    "ai_all-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ai_all-domain.mrs",
+      "path": "./ruleset/tachyon/ai_all-domain.mrs"
+    },
+    "ai_all-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ai_all-classical.txt",
+      "path": "./ruleset/tachyon/ai_all-classical.txt"
+    },
+    "openai-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/openai-domain.mrs",
+      "path": "./ruleset/tachyon/openai-domain.mrs"
+    },
+    "openai-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/openai-classical.txt",
+      "path": "./ruleset/tachyon/openai-classical.txt"
+    },
+    "anthropic-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/anthropic-domain.mrs",
+      "path": "./ruleset/tachyon/anthropic-domain.mrs"
+    },
+    "google_ai-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_ai-domain.mrs",
+      "path": "./ruleset/tachyon/google_ai-domain.mrs"
+    },
+    "xai-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/xai-domain.mrs",
+      "path": "./ruleset/tachyon/xai-domain.mrs"
+    },
+    "openrouter-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/openrouter-domain.mrs",
+      "path": "./ruleset/tachyon/openrouter-domain.mrs"
+    },
+    "cursor-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cursor-domain.mrs",
+      "path": "./ruleset/tachyon/cursor-domain.mrs"
+    },
+    "perplexity-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/perplexity-domain.mrs",
+      "path": "./ruleset/tachyon/perplexity-domain.mrs"
+    },
+    "copilot-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/copilot-domain.mrs",
+      "path": "./ruleset/tachyon/copilot-domain.mrs"
+    },
+    "deepseek-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/deepseek-domain.mrs",
+      "path": "./ruleset/tachyon/deepseek-domain.mrs"
+    },
+    "qwen-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/qwen-domain.mrs",
+      "path": "./ruleset/tachyon/qwen-domain.mrs"
+    },
+    "kimi-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/kimi-domain.mrs",
+      "path": "./ruleset/tachyon/kimi-domain.mrs"
+    },
+    "midjourney-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/midjourney-domain.mrs",
+      "path": "./ruleset/tachyon/midjourney-domain.mrs"
+    },
+    "elevenlabs-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/elevenlabs-domain.mrs",
+      "path": "./ruleset/tachyon/elevenlabs-domain.mrs"
+    },
+    "huggingface-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/huggingface-domain.mrs",
+      "path": "./ruleset/tachyon/huggingface-domain.mrs"
+    },
+    "ai_video-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ai_video-domain.mrs",
+      "path": "./ruleset/tachyon/ai_video-domain.mrs"
+    },
+    "ai_cloud_gpu-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ai_cloud_gpu-domain.mrs",
+      "path": "./ruleset/tachyon/ai_cloud_gpu-domain.mrs"
+    },
+    "youtube-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/youtube-domain.mrs",
+      "path": "./ruleset/tachyon/youtube-domain.mrs"
+    },
+    "twitch-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/twitch-domain.mrs",
+      "path": "./ruleset/tachyon/twitch-domain.mrs"
+    },
+    "twitch_ads-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/twitch_ads-domain.mrs",
+      "path": "./ruleset/tachyon/twitch_ads-domain.mrs"
+    },
+    "kick-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/kick-domain.mrs",
+      "path": "./ruleset/tachyon/kick-domain.mrs"
+    },
+    "spotify-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/spotify-domain.mrs",
+      "path": "./ruleset/tachyon/spotify-domain.mrs"
+    },
+    "netflix-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/netflix-domain.mrs",
+      "path": "./ruleset/tachyon/netflix-domain.mrs"
+    },
+    "netflix-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/netflix-classical.txt",
+      "path": "./ruleset/tachyon/netflix-classical.txt"
+    },
+    "tiktok-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/tiktok-domain.mrs",
+      "path": "./ruleset/tachyon/tiktok-domain.mrs"
+    },
+    "hdrezka-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hdrezka-domain.mrs",
+      "path": "./ruleset/tachyon/hdrezka-domain.mrs"
+    },
+    "anime-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/anime-domain.mrs",
+      "path": "./ruleset/tachyon/anime-domain.mrs"
+    },
+    "pinterest-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/pinterest-domain.mrs",
+      "path": "./ruleset/tachyon/pinterest-domain.mrs"
+    },
+    "soundcloud_music-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/soundcloud_music-domain.mrs",
+      "path": "./ruleset/tachyon/soundcloud_music-domain.mrs"
+    },
+    "rutracker_lampa-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/rutracker_lampa-domain.mrs",
+      "path": "./ruleset/tachyon/rutracker_lampa-domain.mrs"
+    },
+    "patreon_creators-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/patreon_creators-domain.mrs",
+      "path": "./ruleset/tachyon/patreon_creators-domain.mrs"
+    },
+    "youtube_images-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/youtube_images-domain.mrs",
+      "path": "./ruleset/tachyon/youtube_images-domain.mrs"
+    },
+    "tmdb_metadata-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/tmdb_metadata-domain.mrs",
+      "path": "./ruleset/tachyon/tmdb_metadata-domain.mrs"
+    },
+    "streaming_west-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/streaming_west-domain.mrs",
+      "path": "./ruleset/tachyon/streaming_west-domain.mrs"
+    },
+    "streaming_west-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/streaming_west-classical.txt",
+      "path": "./ruleset/tachyon/streaming_west-classical.txt"
+    },
+    "books_archives-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/books_archives-domain.mrs",
+      "path": "./ruleset/tachyon/books_archives-domain.mrs"
+    },
+    "podcasts_radio-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/podcasts_radio-domain.mrs",
+      "path": "./ruleset/tachyon/podcasts_radio-domain.mrs"
+    },
+    "discord-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/discord-domain.mrs",
+      "path": "./ruleset/tachyon/discord-domain.mrs"
+    },
+    "discord-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/discord-ipcidr.mrs",
+      "path": "./ruleset/tachyon/discord-ipcidr.mrs"
+    },
+    "telegram-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/telegram-domain.mrs",
+      "path": "./ruleset/tachyon/telegram-domain.mrs"
+    },
+    "telegram-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/telegram-ipcidr.mrs",
+      "path": "./ruleset/tachyon/telegram-ipcidr.mrs"
+    },
+    "meta-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/meta-domain.mrs",
+      "path": "./ruleset/tachyon/meta-domain.mrs"
+    },
+    "meta-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/meta-ipcidr.mrs",
+      "path": "./ruleset/tachyon/meta-ipcidr.mrs"
+    },
+    "twitter-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/twitter-domain.mrs",
+      "path": "./ruleset/tachyon/twitter-domain.mrs"
+    },
+    "twitter-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/twitter-ipcidr.mrs",
+      "path": "./ruleset/tachyon/twitter-ipcidr.mrs"
+    },
+    "whatsapp-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/whatsapp-domain.mrs",
+      "path": "./ruleset/tachyon/whatsapp-domain.mrs"
+    },
+    "messengers-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/messengers-domain.mrs",
+      "path": "./ruleset/tachyon/messengers-domain.mrs"
+    },
+    "reddit-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/reddit-domain.mrs",
+      "path": "./ruleset/tachyon/reddit-domain.mrs"
+    },
+    "zoom_teams-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/zoom_teams-domain.mrs",
+      "path": "./ruleset/tachyon/zoom_teams-domain.mrs"
+    },
+    "zoom_teams-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/zoom_teams-ipcidr.mrs",
+      "path": "./ruleset/tachyon/zoom_teams-ipcidr.mrs"
+    },
+    "linkedin-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/linkedin-domain.mrs",
+      "path": "./ruleset/tachyon/linkedin-domain.mrs"
+    },
+    "discord_voice-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/discord_voice-domain.mrs",
+      "path": "./ruleset/tachyon/discord_voice-domain.mrs"
+    },
+    "discord_voice-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/discord_voice-ipcidr.mrs",
+      "path": "./ruleset/tachyon/discord_voice-ipcidr.mrs"
+    },
+    "games_all-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/games_all-domain.mrs",
+      "path": "./ruleset/tachyon/games_all-domain.mrs"
+    },
+    "games_all-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/games_all-classical.txt",
+      "path": "./ruleset/tachyon/games_all-classical.txt"
+    },
+    "steam-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/steam-domain.mrs",
+      "path": "./ruleset/tachyon/steam-domain.mrs"
+    },
+    "epicgames-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/epicgames-domain.mrs",
+      "path": "./ruleset/tachyon/epicgames-domain.mrs"
+    },
+    "epicgames-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/epicgames-classical.txt",
+      "path": "./ruleset/tachyon/epicgames-classical.txt"
+    },
+    "ubisoft-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ubisoft-domain.mrs",
+      "path": "./ruleset/tachyon/ubisoft-domain.mrs"
+    },
+    "warthunder-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/warthunder-domain.mrs",
+      "path": "./ruleset/tachyon/warthunder-domain.mrs"
+    },
+    "blizzard-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/blizzard-domain.mrs",
+      "path": "./ruleset/tachyon/blizzard-domain.mrs"
+    },
+    "callofduty-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/callofduty-domain.mrs",
+      "path": "./ruleset/tachyon/callofduty-domain.mrs"
+    },
+    "callofduty-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/callofduty-ipcidr.mrs",
+      "path": "./ruleset/tachyon/callofduty-ipcidr.mrs"
+    },
+    "riot-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/riot-domain.mrs",
+      "path": "./ruleset/tachyon/riot-domain.mrs"
+    },
+    "origin-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/origin-domain.mrs",
+      "path": "./ruleset/tachyon/origin-domain.mrs"
+    },
+    "consoles_all-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/consoles_all-domain.mrs",
+      "path": "./ruleset/tachyon/consoles_all-domain.mrs"
+    },
+    "xbox-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/xbox-domain.mrs",
+      "path": "./ruleset/tachyon/xbox-domain.mrs"
+    },
+    "playstation-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/playstation-domain.mrs",
+      "path": "./ruleset/tachyon/playstation-domain.mrs"
+    },
+    "playstation-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/playstation-ipcidr.mrs",
+      "path": "./ruleset/tachyon/playstation-ipcidr.mrs"
+    },
+    "nintendo-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/nintendo-domain.mrs",
+      "path": "./ruleset/tachyon/nintendo-domain.mrs"
+    },
+    "handheld_consoles-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/handheld_consoles-domain.mrs",
+      "path": "./ruleset/tachyon/handheld_consoles-domain.mrs"
+    },
+    "console_homebrew-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/console_homebrew-domain.mrs",
+      "path": "./ruleset/tachyon/console_homebrew-domain.mrs"
+    },
+    "gog-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/gog-domain.mrs",
+      "path": "./ruleset/tachyon/gog-domain.mrs"
+    },
+    "wargaming-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/wargaming-domain.mrs",
+      "path": "./ruleset/tachyon/wargaming-domain.mrs"
+    },
+    "hoyoverse-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hoyoverse-domain.mrs",
+      "path": "./ruleset/tachyon/hoyoverse-domain.mrs"
+    },
+    "hoyoverse-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hoyoverse-classical.txt",
+      "path": "./ruleset/tachyon/hoyoverse-classical.txt"
+    },
+    "minecraft-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/minecraft-domain.mrs",
+      "path": "./ruleset/tachyon/minecraft-domain.mrs"
+    },
+    "rockstar-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/rockstar-domain.mrs",
+      "path": "./ruleset/tachyon/rockstar-domain.mrs"
+    },
+    "pubg-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/pubg-domain.mrs",
+      "path": "./ruleset/tachyon/pubg-domain.mrs"
+    },
+    "roblox-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/roblox-domain.mrs",
+      "path": "./ruleset/tachyon/roblox-domain.mrs"
+    },
+    "roblox-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/roblox-ipcidr.mrs",
+      "path": "./ruleset/tachyon/roblox-ipcidr.mrs"
+    },
+    "supercell-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/supercell-domain.mrs",
+      "path": "./ruleset/tachyon/supercell-domain.mrs"
+    },
+    "escapefromtarkov-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/escapefromtarkov-domain.mrs",
+      "path": "./ruleset/tachyon/escapefromtarkov-domain.mrs"
+    },
+    "faceit-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/faceit-domain.mrs",
+      "path": "./ruleset/tachyon/faceit-domain.mrs"
+    },
+    "game_backends-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/game_backends-domain.mrs",
+      "path": "./ruleset/tachyon/game_backends-domain.mrs"
+    },
+    "cs2_dota2-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cs2_dota2-domain.mrs",
+      "path": "./ruleset/tachyon/cs2_dota2-domain.mrs"
+    },
+    "cs2_dota2-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cs2_dota2-ipcidr.mrs",
+      "path": "./ruleset/tachyon/cs2_dota2-ipcidr.mrs"
+    },
+    "survival_coop-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/survival_coop-domain.mrs",
+      "path": "./ruleset/tachyon/survival_coop-domain.mrs"
+    },
+    "mmorpg-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/mmorpg-domain.mrs",
+      "path": "./ruleset/tachyon/mmorpg-domain.mrs"
+    },
+    "netease_tencent_games-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/netease_tencent_games-domain.mrs",
+      "path": "./ruleset/tachyon/netease_tencent_games-domain.mrs"
+    },
+    "japanese_publishers-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/japanese_publishers-domain.mrs",
+      "path": "./ruleset/tachyon/japanese_publishers-domain.mrs"
+    },
+    "fighting_racing-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/fighting_racing-domain.mrs",
+      "path": "./ruleset/tachyon/fighting_racing-domain.mrs"
+    },
+    "strategy_sim-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/strategy_sim-domain.mrs",
+      "path": "./ruleset/tachyon/strategy_sim-domain.mrs"
+    },
+    "meta_quest-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/meta_quest-domain.mrs",
+      "path": "./ruleset/tachyon/meta_quest-domain.mrs"
+    },
+    "chess_boardgames-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/chess_boardgames-domain.mrs",
+      "path": "./ruleset/tachyon/chess_boardgames-domain.mrs"
+    },
+    "gaming_mods_stats-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/gaming_mods_stats-domain.mrs",
+      "path": "./ruleset/tachyon/gaming_mods_stats-domain.mrs"
+    },
+    "apple-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/apple-domain.mrs",
+      "path": "./ruleset/tachyon/apple-domain.mrs"
+    },
+    "microsoft-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/microsoft-domain.mrs",
+      "path": "./ruleset/tachyon/microsoft-domain.mrs"
+    },
+    "microsoft-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/microsoft-classical.txt",
+      "path": "./ruleset/tachyon/microsoft-classical.txt"
+    },
+    "google_play-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_play-domain.mrs",
+      "path": "./ruleset/tachyon/google_play-domain.mrs"
+    },
+    "google_play-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_play-classical.txt",
+      "path": "./ruleset/tachyon/google_play-classical.txt"
+    },
+    "github-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/github-domain.mrs",
+      "path": "./ruleset/tachyon/github-domain.mrs"
+    },
+    "github-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/github-classical.txt",
+      "path": "./ruleset/tachyon/github-classical.txt"
+    },
+    "docker-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/docker-domain.mrs",
+      "path": "./ruleset/tachyon/docker-domain.mrs"
+    },
+    "hodca-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hodca-domain.mrs",
+      "path": "./ruleset/tachyon/hodca-domain.mrs"
+    },
+    "jetbrains-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/jetbrains-domain.mrs",
+      "path": "./ruleset/tachyon/jetbrains-domain.mrs"
+    },
+    "gitlab_notion-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/gitlab_notion-domain.mrs",
+      "path": "./ruleset/tachyon/gitlab_notion-domain.mrs"
+    },
+    "figma_adobe-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/figma_adobe-domain.mrs",
+      "path": "./ruleset/tachyon/figma_adobe-domain.mrs"
+    },
+    "pkg_registries-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/pkg_registries-domain.mrs",
+      "path": "./ruleset/tachyon/pkg_registries-domain.mrs"
+    },
+    "paas_db-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/paas_db-domain.mrs",
+      "path": "./ruleset/tachyon/paas_db-domain.mrs"
+    },
+    "google_services-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_services-domain.mrs",
+      "path": "./ruleset/tachyon/google_services-domain.mrs"
+    },
+    "google_services-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_services-classical.txt",
+      "path": "./ruleset/tachyon/google_services-classical.txt"
+    },
+    "captcha_auth-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/captcha_auth-domain.mrs",
+      "path": "./ruleset/tachyon/captcha_auth-domain.mrs"
+    },
+    "cloud_gaming_remote-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cloud_gaming_remote-domain.mrs",
+      "path": "./ruleset/tachyon/cloud_gaming_remote-domain.mrs"
+    },
+    "cloud_storage-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cloud_storage-domain.mrs",
+      "path": "./ruleset/tachyon/cloud_storage-domain.mrs"
+    },
+    "cloud_storage-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cloud_storage-classical.txt",
+      "path": "./ruleset/tachyon/cloud_storage-classical.txt"
+    },
+    "gamedev_3d-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/gamedev_3d-domain.mrs",
+      "path": "./ruleset/tachyon/gamedev_3d-domain.mrs"
+    },
+    "security_passwords-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/security_passwords-domain.mrs",
+      "path": "./ruleset/tachyon/security_passwords-domain.mrs"
+    },
+    "smarthome_iot-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/smarthome_iot-domain.mrs",
+      "path": "./ruleset/tachyon/smarthome_iot-domain.mrs"
+    },
+    "smarttv_apps-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/smarttv_apps-domain.mrs",
+      "path": "./ruleset/tachyon/smarttv_apps-domain.mrs"
+    },
+    "tv_boxes-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/tv_boxes-domain.mrs",
+      "path": "./ruleset/tachyon/tv_boxes-domain.mrs"
+    },
+    "smart_cars-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/smart_cars-domain.mrs",
+      "path": "./ruleset/tachyon/smart_cars-domain.mrs"
+    },
+    "linux_repos-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/linux_repos-domain.mrs",
+      "path": "./ruleset/tachyon/linux_repos-domain.mrs"
+    },
+    "cloudflare-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cloudflare-ipcidr.mrs",
+      "path": "./ruleset/tachyon/cloudflare-ipcidr.mrs"
+    },
+    "cloudfront-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/cloudfront-ipcidr.mrs",
+      "path": "./ruleset/tachyon/cloudfront-ipcidr.mrs"
+    },
+    "fastly-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/fastly-domain.mrs",
+      "path": "./ruleset/tachyon/fastly-domain.mrs"
+    },
+    "hetzner-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hetzner-ipcidr.mrs",
+      "path": "./ruleset/tachyon/hetzner-ipcidr.mrs"
+    },
+    "ovh-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ovh-ipcidr.mrs",
+      "path": "./ruleset/tachyon/ovh-ipcidr.mrs"
+    },
+    "digitalocean-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/digitalocean-ipcidr.mrs",
+      "path": "./ruleset/tachyon/digitalocean-ipcidr.mrs"
+    },
+    "speedtest-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/speedtest-domain.mrs",
+      "path": "./ruleset/tachyon/speedtest-domain.mrs"
+    },
+    "speedtest-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/speedtest-classical.txt",
+      "path": "./ruleset/tachyon/speedtest-classical.txt"
+    },
+    "doh_dot_dns-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/doh_dot_dns-domain.mrs",
+      "path": "./ruleset/tachyon/doh_dot_dns-domain.mrs"
+    },
+    "doh_dot_dns-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/doh_dot_dns-ipcidr.mrs",
+      "path": "./ruleset/tachyon/doh_dot_dns-ipcidr.mrs"
+    },
+    "vps_clouds-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/vps_clouds-ipcidr.mrs",
+      "path": "./ruleset/tachyon/vps_clouds-ipcidr.mrs"
+    },
+    "crypto-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/crypto-domain.mrs",
+      "path": "./ruleset/tachyon/crypto-domain.mrs"
+    },
+    "paypal_fintech-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/paypal_fintech-domain.mrs",
+      "path": "./ruleset/tachyon/paypal_fintech-domain.mrs"
+    },
+    "news-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/news-domain.mrs",
+      "path": "./ruleset/tachyon/news-domain.mrs"
+    },
+    "torrent-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/torrent-domain.mrs",
+      "path": "./ruleset/tachyon/torrent-domain.mrs"
+    },
+    "tor-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/tor-domain.mrs",
+      "path": "./ruleset/tachyon/tor-domain.mrs"
+    },
+    "porn-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/porn-domain.mrs",
+      "path": "./ruleset/tachyon/porn-domain.mrs"
+    },
+    "porn-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/porn-classical.txt",
+      "path": "./ruleset/tachyon/porn-classical.txt"
+    },
+    "travel_booking-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/travel_booking-domain.mrs",
+      "path": "./ruleset/tachyon/travel_booking-domain.mrs"
+    },
+    "shopping_global-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/shopping_global-domain.mrs",
+      "path": "./ruleset/tachyon/shopping_global-domain.mrs"
+    },
+    "shopping_global-classical": {
+      "type": "http",
+      "behavior": "classical",
+      "format": "text",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/shopping_global-classical.txt",
+      "path": "./ruleset/tachyon/shopping_global-classical.txt"
+    },
+    "edtech_learning-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/edtech_learning-domain.mrs",
+      "path": "./ruleset/tachyon/edtech_learning-domain.mrs"
+    },
+    "freelance_remote-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/freelance_remote-domain.mrs",
+      "path": "./ruleset/tachyon/freelance_remote-domain.mrs"
+    },
+    "sports_fitness-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/sports_fitness-domain.mrs",
+      "path": "./ruleset/tachyon/sports_fitness-domain.mrs"
+    },
+    "ads_hagezi_pro-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/ads_hagezi_pro-domain.mrs",
+      "path": "./ruleset/tachyon/ads_hagezi_pro-domain.mrs"
+    },
+    "android_ads_block-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/android_ads_block-domain.mrs",
+      "path": "./ruleset/tachyon/android_ads_block-domain.mrs"
+    },
+    "win_spy-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/win_spy-domain.mrs",
+      "path": "./ruleset/tachyon/win_spy-domain.mrs"
+    },
+    "xiaomi_smarttv_ads-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/xiaomi_smarttv_ads-domain.mrs",
+      "path": "./ruleset/tachyon/xiaomi_smarttv_ads-domain.mrs"
+    },
+    "gambling_block-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/gambling_block-domain.mrs",
+      "path": "./ruleset/tachyon/gambling_block-domain.mrs"
+    },
+    "phishing_malware_block-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/phishing_malware_block-domain.mrs",
+      "path": "./ruleset/tachyon/phishing_malware_block-domain.mrs"
+    },
+    "telemetry_mobile_block-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/telemetry_mobile_block-domain.mrs",
+      "path": "./ruleset/tachyon/telemetry_mobile_block-domain.mrs"
+    },
+    "et_spamhaus_block-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/et_spamhaus_block-ipcidr.mrs",
+      "path": "./ruleset/tachyon/et_spamhaus_block-ipcidr.mrs"
+    },
+    "hagezi_tif_ip_block-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/hagezi_tif_ip_block-ipcidr.mrs",
+      "path": "./ruleset/tachyon/hagezi_tif_ip_block-ipcidr.mrs"
+    },
+    "botnet_attackers_ip_block-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/botnet_attackers_ip_block-ipcidr.mrs",
+      "path": "./ruleset/tachyon/botnet_attackers_ip_block-ipcidr.mrs"
+    },
+    "google_meet-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_meet-domain.mrs",
+      "path": "./ruleset/tachyon/google_meet-domain.mrs"
+    },
+    "google_meet-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/google_meet-ipcidr.mrs",
+      "path": "./ruleset/tachyon/google_meet-ipcidr.mrs"
+    },
+    "geosite_ru-domain": {
+      "type": "http",
+      "behavior": "domain",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geosite_ru-domain.mrs",
+      "path": "./ruleset/tachyon/geosite_ru-domain.mrs"
+    },
+    "geoip_ru-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geoip_ru-ipcidr.mrs",
+      "path": "./ruleset/tachyon/geoip_ru-ipcidr.mrs"
+    },
+    "geoip_us-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geoip_us-ipcidr.mrs",
+      "path": "./ruleset/tachyon/geoip_us-ipcidr.mrs"
+    },
+    "geoip_cn-ipcidr": {
+      "type": "http",
+      "behavior": "ipcidr",
+      "format": "mrs",
+      "interval": 21600,
+      "proxy": "DIRECT",
+      "url": "https://raw.githubusercontent.com/paintingpromisesss/tachyon-mihomo/generated/geoip_cn-ipcidr.mrs",
+      "path": "./ruleset/tachyon/geoip_cn-ipcidr.mrs"
+    }
+  }
+}
