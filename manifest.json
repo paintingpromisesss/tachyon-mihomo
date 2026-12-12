@@ -1,0 +1,2125 @@
+{
+  "upstream": "https://github.com/Dushnilin/tachyon-lists.git",
+  "upstream_ref": "e6e0055b9ca91c951898b4711b14978bd9559a72",
+  "total_categories": 164,
+  "categories": {
+    "russia_inside": {
+      "title": "Россия (внутри) — сводный набор регионально ограниченных в РФ ресурсов",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 73305,
+          "file": "russia_inside-domain.mrs",
+          "sha256": "a8b429bfa0003e86fe5a9f5f0e9eb7207e143552cfbe31607b83d272e97d3155"
+        },
+        "classical": {
+          "rules": 107,
+          "file": "russia_inside-classical.txt",
+          "sha256": "6b67801cc676668c6e11333a5e8f3335f69679de1c320ef34c3521aa1c930626"
+        }
+      }
+    },
+    "geoblock": {
+      "title": "Геоблок — зарубежные сервисы, закрывшие доступ с российских IP",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1192,
+          "file": "geoblock-domain.mrs",
+          "sha256": "04c2aa24da339295c358c61b364efd10b9622d6f6a068bb8692a91c6458c4e73"
+        },
+        "classical": {
+          "rules": 107,
+          "file": "geoblock-classical.txt",
+          "sha256": "6b67801cc676668c6e11333a5e8f3335f69679de1c320ef34c3521aa1c930626"
+        }
+      }
+    },
+    "block": {
+      "title": "Базовый региональный список (block) — домены с прямыми сетевыми ограничениями",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 996,
+          "file": "block-domain.mrs",
+          "sha256": "35767264229ee923df33086d6e61710ef5ca4383d9942ec70bd412ed534a3fbb"
+        }
+      }
+    },
+    "ru_blocked": {
+      "title": "Региональный список RU (очищенный) — актуальные домены с ограниченным доступом",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 72928,
+          "file": "ru_blocked-domain.mrs",
+          "sha256": "ca368e1a89201dc79a5fec1c0a7e28deb4f0fc6c9cfe013f57605d2979a31547"
+        }
+      }
+    },
+    "ru_blocked_all": {
+      "title": "Региональный список RU (полный) — все домены, поддомены и зеркала",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1699638,
+          "file": "ru_blocked_all-domain.mrs",
+          "sha256": "8b357bb1102288ac151c446fc557b9716bbd40b44ba4f37e9c4f37b612dad615"
+        }
+      }
+    },
+    "antifilter": {
+      "title": "Antifilter Community — сводный список маршрутизации сообщества",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 420,
+          "file": "antifilter-domain.mrs",
+          "sha256": "0baf570432a198f2eada577ed248639cbf5e4c240eeb1991b885d5ffe90b629f"
+        }
+      }
+    },
+    "refilter": {
+      "title": "Re:filter — выверенный список региональных маршрутов и геоблока без лишних доменов",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 72849,
+          "file": "refilter-domain.mrs",
+          "sha256": "402cd3ab8eb7b784e7f0193a65fbe62f939215907ef7539ae73ade31d06a370b"
+        }
+      }
+    },
+    "russia_outside": {
+      "title": "Россия (снаружи) — сервисы РФ для доступа из-за рубежа",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 439,
+          "file": "russia_outside-domain.mrs",
+          "sha256": "dce00c1e502dc8b4e6f18c187d4ed10528bf84405d6aa6f601106811a91d3d44"
+        }
+      }
+    },
+    "ukraine_inside": {
+      "title": "Украина (внутри) — российские сервисы, соцсети, банки и ресурсы с региональными ограничениями",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1435,
+          "file": "ukraine_inside-domain.mrs",
+          "sha256": "0a9903b888fbc3c9393b433df59d16915952f980a7495563d778fe48f621aee7"
+        }
+      }
+    },
+    "belarus_inside": {
+      "title": "Беларусь (внутри) — региональный набор сайтов, медиа и зарубежных платформ",
+      "group": "regional",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 73,
+          "file": "belarus_inside-domain.mrs",
+          "sha256": "511d0f3dad004be219ba7f63a40f774d4d64ef03dfa8e0be8161e894d2a9bf4c"
+        }
+      }
+    },
+    "kz_inside": {
+      "title": "Казахстан (внутри) — банки (Kaspi, Halyk, Freedom), eGov и сервисы РК",
+      "group": "regional",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 42,
+          "file": "kz_inside-domain.mrs",
+          "sha256": "5213b7ebbcc330f7703b5b5b9f8815b0a757f99624de5838052c32a977ae05e6"
+        }
+      }
+    },
+    "ru_whitelist": {
+      "title": "Белый список РФ (Direct) — Госуслуги, банки, маркетплейсы, капчи и госсайты",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 414,
+          "file": "ru_whitelist-domain.mrs",
+          "sha256": "28d2f79c99c00f2eb3be4ef1facf6e72d1a94c044cac2fda8e8ab5cc456f74eb"
+        },
+        "classical": {
+          "rules": 9,
+          "file": "ru_whitelist-classical.txt",
+          "sha256": "9a830ca59c2531d757621d267e3caa64e1119b6c1be2503b4e4284ac491d84a4"
+        }
+      }
+    },
+    "ru_domains": {
+      "title": "Рунет и СНГ (Direct) — доменные зоны .ru, .рф, .su, .by, .kz и компании РФ",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 862,
+          "file": "ru_domains-domain.mrs",
+          "sha256": "aed09f2ad94a1581a8433513c111682b948cc135d6994974c4371f79535ffaad"
+        }
+      }
+    },
+    "ru_only_inside": {
+      "title": "Только из РФ (Direct) — госпорталы, банки и сервисы, ограничивающие VPN IP",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 439,
+          "file": "ru_only_inside-domain.mrs",
+          "sha256": "dce00c1e502dc8b4e6f18c187d4ed10528bf84405d6aa6f601106811a91d3d44"
+        }
+      }
+    },
+    "push": {
+      "title": "Push-уведомления (Direct) — Apple APNs, Google FCM, Huawei, Xiaomi, Samsung",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 29,
+          "file": "push-domain.mrs",
+          "sha256": "34278a6014df38d3ee87a88fbec66568b0a776d2d5dc4886e53e46038e3c2029"
+        }
+      }
+    },
+    "steam_cdn": {
+      "title": "Steam CDN и загрузка игр (Direct) — скачивание игр и патчей напрямую мимо VPN",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 99,
+          "file": "steam_cdn-domain.mrs",
+          "sha256": "fcb519677e1702ad259a24c55ed4dab967aa80ccad0f104ae77dae2923198f9a"
+        }
+      }
+    },
+    "consoles_cdn": {
+      "title": "CDN загрузок приставок (Direct) — скачивание игр и прошивок Xbox, PSN, Nintendo, Quest и SteamOS напрямую",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 16,
+          "file": "consoles_cdn-domain.mrs",
+          "sha256": "d6d4558694d0791165a32633bf8504545fe8abc804d9de677f95e9d90840e3ed"
+        }
+      }
+    },
+    "captive_ntp_stun": {
+      "title": "Captive Portal, NTP и STUN (Direct) — проверка интернета, точное время и NAT-проброс",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 492,
+          "file": "captive_ntp_stun-domain.mrs",
+          "sha256": "260100e2d7d9cdea3ddb1de8a3ce4b3c239ad87bd1c518429d3268691a60b97b"
+        }
+      }
+    },
+    "os_updates_cdn": {
+      "title": "Обновления ОС и OTA (Direct) — Windows Update, Apple Software Update, Android OTA",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 386,
+          "file": "os_updates_cdn-domain.mrs",
+          "sha256": "860e7212ec7acfd1e057d7c070e27eb19f9a2f5463a175f1a834e386f194fe73"
+        }
+      }
+    },
+    "ru_banks_gov": {
+      "title": "Банки РФ, Госуслуги и маркетплейсы (Direct, компактный) — облегчённый список для роутеров",
+      "group": "direct",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 777,
+          "file": "ru_banks_gov-domain.mrs",
+          "sha256": "aaeaf2052933351ed3d52782a9133fa37df017612d14927507a7c2260f429881"
+        }
+      }
+    },
+    "ai_all": {
+      "title": "Нейросети и ИИ (все) — OpenAI, Claude, Gemini, Grok, OpenRouter, OpenCode, Cursor, Perplexity, DeepSeek, Qwen, Kimi",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 461,
+          "file": "ai_all-domain.mrs",
+          "sha256": "b3724ac232652aa42f0fb114ced3265f730cf8929b257027ccbdd2db4e5a6c14"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "ai_all-classical.txt",
+          "sha256": "a7c062a96c54273cc12d1cf3c7814376f0e35aa0da56f85c623a6967c3f6cf2f"
+        }
+      }
+    },
+    "openai": {
+      "title": "OpenAI — ChatGPT, Sora, GPT API, o1/o3 и CDN-ресурсы",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 22,
+          "file": "openai-domain.mrs",
+          "sha256": "bd1f875bde72dd53e52b8ea6572e192295ddbd2d779c96ede9a1f6b7e93cfa64"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "openai-classical.txt",
+          "sha256": "a7c062a96c54273cc12d1cf3c7814376f0e35aa0da56f85c623a6967c3f6cf2f"
+        }
+      }
+    },
+    "anthropic": {
+      "title": "Anthropic — Claude AI, Claude Code, Console и API",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 20,
+          "file": "anthropic-domain.mrs",
+          "sha256": "90f04fee797fa67f70b7d9bcff383c9c262b6d0014e489d82f2e96f3e28359a6"
+        }
+      }
+    },
+    "google_ai": {
+      "title": "Google AI — Gemini, AI Studio, NotebookLM, Antigravity, Jules, DeepMind и Vertex AI",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 58,
+          "file": "google_ai-domain.mrs",
+          "sha256": "d603cdf85aa4241a7ae85e7ca04b3c0451de9fb7d1ab6368407cfca1c8473998"
+        }
+      }
+    },
+    "xai": {
+      "title": "xAI — нейросеть Grok (grok.com, x.ai и API)",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 6,
+          "file": "xai-domain.mrs",
+          "sha256": "2fa217208293e9461644df323e96d578c7478218c08bf9c39a21391ca98761b2"
+        }
+      }
+    },
+    "openrouter": {
+      "title": "OpenRouter, Poe, Groq и Mistral — единые LLM API-шлюзы и быстрый облачный инференс",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 31,
+          "file": "openrouter-domain.mrs",
+          "sha256": "3408d9de6b3b3cfc5a7830978aef762465fc1c3acfa0eeb12a3a3a482ad990e4"
+        }
+      }
+    },
+    "cursor": {
+      "title": "Cursor, OpenCode, Windsurf и AI-кодинг — ИИ-редакторы, терминальные агенты и генераторы",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 70,
+          "file": "cursor-domain.mrs",
+          "sha256": "a8ad3654040e82a40d77a1fe9949706987a529620557c9ad2df73bcc393b57b8"
+        }
+      }
+    },
+    "perplexity": {
+      "title": "Perplexity AI — поисковая нейросеть, Deep Research, You.com и Genspark",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 11,
+          "file": "perplexity-domain.mrs",
+          "sha256": "1e31ce7bc71e856795e4211a4879de9b86f7ac5c02a58a3fe2be3931a5af329b"
+        }
+      }
+    },
+    "copilot": {
+      "title": "Microsoft & GitHub Copilot — GitHub Copilot, Copilot Chat, Workspace и Designer",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 14,
+          "file": "copilot-domain.mrs",
+          "sha256": "d3e92828f7df3a470787cc535ffc6d72d005e619575813b57a906f12e6db6fc2"
+        }
+      }
+    },
+    "deepseek": {
+      "title": "DeepSeek и Manus — нейросети DeepSeek-R1/V3 и Manus",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 7,
+          "file": "deepseek-domain.mrs",
+          "sha256": "784c2e3ad284cf407321a510ab27b16c5818f39a78d84c31f690d670716c2cd1"
+        }
+      }
+    },
+    "qwen": {
+      "title": "Qwen (Alibaba Cloud) — нейросеть Qwen Chat, Qwen API и ModelScope",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 8,
+          "file": "qwen-domain.mrs",
+          "sha256": "8da093fdfa52b08b3150fa41d47ce948be36896f59a73987db858c6a0f401d13"
+        }
+      }
+    },
+    "kimi": {
+      "title": "Kimi (Moonshot AI) — нейросеть Kimi Chat и Moonshot API",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 11,
+          "file": "kimi-domain.mrs",
+          "sha256": "881034e9f15263b440665c46411550aa9638242bf410394ab548c75115e90531"
+        }
+      }
+    },
+    "midjourney": {
+      "title": "Midjourney, Flux и Civitai — генерация изображений, LoRA-модели, Leonardo, Krea и 3D",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 42,
+          "file": "midjourney-domain.mrs",
+          "sha256": "37989fbdc93d65713531fa7c520993fc22e6705cba420c673b01c3e7fd3ac40f"
+        }
+      }
+    },
+    "elevenlabs": {
+      "title": "ElevenLabs, Suno, Udio и Runway — синтез речи, генерация музыки и ИИ-видео",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 45,
+          "file": "elevenlabs-domain.mrs",
+          "sha256": "d491de3abb575f829902406ca45541fea4f6861070d9b617507bacf965bb9e69"
+        }
+      }
+    },
+    "huggingface": {
+      "title": "Hugging Face, Ollama и Character.AI — открытые LLM-модели, локальный запуск и ролевые чаты",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 49,
+          "file": "huggingface-domain.mrs",
+          "sha256": "5a168a0b7e6b1c6d43810a1693d6e1e6be8dac83b909011f7de55ab47dde7152"
+        }
+      }
+    },
+    "ai_video": {
+      "title": "Генерация ИИ-видео и аватаров — Kling AI, Hailuo (MiniMax), Luma, Pika, HeyGen и Vidu",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 39,
+          "file": "ai_video-domain.mrs",
+          "sha256": "d8d90f9d689a1e9bfbd64cbe926ddea0aec5002ae1a5051355217ad548bfd356"
+        }
+      }
+    },
+    "ai_cloud_gpu": {
+      "title": "Облачные GPU и ИИ-инференс — RunPod, Vast.ai, Replicate, Fal.ai, Together AI и Modal",
+      "group": "ai",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 35,
+          "file": "ai_cloud_gpu-domain.mrs",
+          "sha256": "c4b74c0362d4467dc55143216e97ab772f3d1ba7d7de76b1f2b39601e5780084"
+        }
+      }
+    },
+    "youtube": {
+      "title": "YouTube — видеосервис, YouTube Music, Studio и кэш-серверы (googlevideo / ytimg)",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 182,
+          "file": "youtube-domain.mrs",
+          "sha256": "b21d3ac2596af2f993b3c29aa3b6642087fba2f85c7d3fac5b32872104dfc153"
+        }
+      }
+    },
+    "twitch": {
+      "title": "Twitch — стриминговая платформа, видеопотоки (ttvnw.net) и чат",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 43,
+          "file": "twitch-domain.mrs",
+          "sha256": "10c1b88aa89c47e6349d27ed1eeafdd1bf394c726fe35fb1a2770010f857a80e"
+        }
+      }
+    },
+    "twitch_ads": {
+      "title": "Twitch (без рекламы и 1080p+) — серверы манифестов качества видео и рекламы",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 7,
+          "file": "twitch_ads-domain.mrs",
+          "sha256": "d7bfaf6882f5df0be66b09ba04595d912bd4e363912799a27d57fbc9f155532b"
+        }
+      }
+    },
+    "kick": {
+      "title": "Kick — стриминговая платформа, видеопотоки и чат",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 5,
+          "file": "kick-domain.mrs",
+          "sha256": "e0ee2990f3e1a2b42f010c30d22c3c4e15932cd3d056f6a2db668a6d30a364e5"
+        }
+      }
+    },
+    "spotify": {
+      "title": "Spotify — музыкальный стриминг, аудио-CDN и клиентские API",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 25,
+          "file": "spotify-domain.mrs",
+          "sha256": "7daebb3aabaaec58b9676703f084abe7189a8ea49aaea84b3b9d9608c9ac5fa3"
+        }
+      }
+    },
+    "netflix": {
+      "title": "Netflix — онлайн-кинотеатр, видеопотоки (nflxvideo.net) и статика",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 24,
+          "file": "netflix-domain.mrs",
+          "sha256": "daecea060b67af1c82fe9624e7a164f59d16be6ee4d61257526e0be0e9a5b57c"
+        },
+        "classical": {
+          "rules": 4,
+          "file": "netflix-classical.txt",
+          "sha256": "8178c14fe3542643891a9306e3c2f48006b9de29eb26ff0892b3ac8aecda3970"
+        }
+      }
+    },
+    "tiktok": {
+      "title": "TikTok — приложение, веб-версия и медиа-CDN ByteDance",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 46,
+          "file": "tiktok-domain.mrs",
+          "sha256": "fdc3ad6448ef500728cd856d5c1cdb700065b385d8d2aa904d0e91675d0701c0"
+        }
+      }
+    },
+    "hdrezka": {
+      "title": "HDRezka — онлайн-кинотеатр, видео-балансеры (Voidboost) и актуальные зеркала",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 24,
+          "file": "hdrezka-domain.mrs",
+          "sha256": "c88a7f4b2e739ed29cdc6bc042e3061817fd3993d56ed11b9f221998bb595644"
+        }
+      }
+    },
+    "anime": {
+      "title": "Аниме — Shikimori, AnimeGO, Jut.su, Kodik, Anilibria, Crunchyroll",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 50,
+          "file": "anime-domain.mrs",
+          "sha256": "eea57e4de656bdfd864d3a372df6cfd2dd9cd016b6b18dbb63fad0cccd70dd8f"
+        }
+      }
+    },
+    "pinterest": {
+      "title": "Pinterest — фотохостинг, пины и серверы изображений (pinimg.com)",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 52,
+          "file": "pinterest-domain.mrs",
+          "sha256": "10eec315ff8c0ea34b8c2f2aedac160840d4b5721a37f0cdba1cf48c46e68803"
+        }
+      }
+    },
+    "soundcloud_music": {
+      "title": "SoundCloud, Deezer, Tidal и Genius — музыкальные стриминги, тексты песен и Hi-Fi аудио",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 30,
+          "file": "soundcloud_music-domain.mrs",
+          "sha256": "cb96ed972aa9cbae916cd98f007aa73418b9d289d3fe592c75d2696641073d5f"
+        }
+      }
+    },
+    "rutracker_lampa": {
+      "title": "RuTracker, Lampa, KinoPub и Flibusta — трекеры, онлайн-кинотеатры для ТВ и библиотеки",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 119,
+          "file": "rutracker_lampa-domain.mrs",
+          "sha256": "0265262dce2aaea88d189fb5634addb2a246f42ec3846883d4dfc9e88f725aa1"
+        }
+      }
+    },
+    "patreon_creators": {
+      "title": "Patreon, Medium, Substack, DeviantArt и Pixiv — платформы авторов, блогов и иллюстраторов",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 49,
+          "file": "patreon_creators-domain.mrs",
+          "sha256": "c4fc8889c6a4411fba6637db112f97f31c5ed7383904df1a7deef7da3b60d1f6"
+        }
+      }
+    },
+    "youtube_images": {
+      "title": "YouTube (только превью, аватарки и интерфейс — без видеопотока googlevideo)",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 12,
+          "file": "youtube_images-domain.mrs",
+          "sha256": "825ea26713c9a989b862cbcd3e5ba5752035f3e5c426c059eb6fa1bfb103bcb0"
+        }
+      }
+    },
+    "tmdb_metadata": {
+      "title": "Постеры и базы фильмов для Lampa, Plex, Kodi и Jellyfin — TMDB, TheTVDB, IMDb и Last.fm",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 43,
+          "file": "tmdb_metadata-domain.mrs",
+          "sha256": "93d5e26242c2aa77f86bb8f6660248329aeeddb36c6475424843b1a0de42b26e"
+        }
+      }
+    },
+    "streaming_west": {
+      "title": "Зарубежные онлайн-кинотеатры — Disney+, HBO Max, Amazon Prime Video, Hulu, Paramount+ и Plex",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 335,
+          "file": "streaming_west-domain.mrs",
+          "sha256": "ff4ed7e63383c95cf223b2fdcfe4c7a117099a6cff2dd0f4fa662b8b2f675d44"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "streaming_west-classical.txt",
+          "sha256": "ea815f85eec2a2b9a88162f180319e8504810d7f154d071f7539fba3a6bbb03b"
+        }
+      }
+    },
+    "books_archives": {
+      "title": "Архивы интернета и научные библиотеки — Wayback Machine, Sci-Hub, LibGen, Anna's Archive и Z-Library",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 124,
+          "file": "books_archives-domain.mrs",
+          "sha256": "9d7fcebafb10afa36678579fbfb5e111ce4f586e27b7ba146a25b007e18a1c65"
+        }
+      }
+    },
+    "podcasts_radio": {
+      "title": "Подкасты, онлайн-радио и аудиокниги — хостинги Apple/Spotify подкастов, TuneIn, DI.FM и Audible",
+      "group": "media",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 54,
+          "file": "podcasts_radio-domain.mrs",
+          "sha256": "9f347aa1fc183e724d449b50dd491feabade67ef3de2090bb1647dfce4d154d0"
+        }
+      }
+    },
+    "discord": {
+      "title": "Discord — мессенджер, чаты, CDN вложений и голосовые шлюзы",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 28,
+          "file": "discord-domain.mrs",
+          "sha256": "d7387b23e75ca9a93086ee7f9d398efb936c64bdbb85d97aa7dea99de2381891"
+        },
+        "ipcidr": {
+          "rules": 457,
+          "file": "discord-ipcidr.mrs",
+          "sha256": "f63096dd47773dc8abc148388ad0ad4875d0dd87cf5b80d4b1859d65aef307ca"
+        }
+      }
+    },
+    "telegram": {
+      "title": "Telegram — мессенджер, веб-клиенты, Telegraph и все датацентры (DC1–DC5)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 27,
+          "file": "telegram-domain.mrs",
+          "sha256": "91b96e3e7a683f2e12f8bfd7ad05a0d9225a2272eb24a5abf6295cc2c3e4870b"
+        },
+        "ipcidr": {
+          "rules": 12,
+          "file": "telegram-ipcidr.mrs",
+          "sha256": "d121af95b9aeca3d8c29b2112d5e6685b2a6716383df8ae31b5fbb3408c527b3"
+        }
+      }
+    },
+    "meta": {
+      "title": "Meta — Instagram, Facebook, Threads, Messenger и медиа-серверы (fbcdn)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 486,
+          "file": "meta-domain.mrs",
+          "sha256": "2380984699b92431a7b84875d59bc29c8a08f12a48a1bf7eb13b76c345bd67a8"
+        },
+        "ipcidr": {
+          "rules": 123,
+          "file": "meta-ipcidr.mrs",
+          "sha256": "fa655d918ad612237015b76a260b12d203bedd27923b6f9ac32e29324747d1e3"
+        }
+      }
+    },
+    "twitter": {
+      "title": "X (Twitter) — соцсеть, короткие ссылки t.co и медиа-CDN (twimg.com)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 27,
+          "file": "twitter-domain.mrs",
+          "sha256": "219b3c9d3797535d4a9fc7830061a2341f2b6f14d6c1ec637e5d26b3fd54c1bb"
+        },
+        "ipcidr": {
+          "rules": 20,
+          "file": "twitter-ipcidr.mrs",
+          "sha256": "16727d291489484dc0044f0b3b1e4195f82b9d529580b94d7ec1ed3354008bb4"
+        }
+      }
+    },
+    "whatsapp": {
+      "title": "WhatsApp — мессенджер, аудио/видеозвонки, веб-клиент и медиа-серверы (отдельно от Meta)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 9,
+          "file": "whatsapp-domain.mrs",
+          "sha256": "714aa76a80f1a8b5307aa8af28559952c967bbfcd068c556bfb5560f823e6cdf"
+        }
+      }
+    },
+    "messengers": {
+      "title": "Signal, Viber, TeamSpeak и Matrix — мессенджеры и голосовые чаты",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 30,
+          "file": "messengers-domain.mrs",
+          "sha256": "59972e02db5de5db3e437ce9cd9866b61cc5f1df4967281f7f6d923cc8786825"
+        }
+      }
+    },
+    "reddit": {
+      "title": "Reddit — форум, приложение, видеоплеер (v.redd.it) и изображения (i.redd.it)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 12,
+          "file": "reddit-domain.mrs",
+          "sha256": "3c7c686ade3088c4781d8bee262c61603618db5b2be4e3e63607b591db7b4ebc"
+        }
+      }
+    },
+    "zoom_teams": {
+      "title": "Zoom, Google Meet, MS Teams, Webex и Slack — рабочие видеоконференции и корпоративные чаты",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 52,
+          "file": "zoom_teams-domain.mrs",
+          "sha256": "675f1cbc6d9a2c9b6565aff2a22f90caa5aba0a4d2e1ff77c30f4e066e58a26c"
+        },
+        "ipcidr": {
+          "rules": 62,
+          "file": "zoom_teams-ipcidr.mrs",
+          "sha256": "adf9d261f2a99d8d13fe206f0e2c9bd5e2396a35e802194c6fbc34d10f9c161e"
+        }
+      }
+    },
+    "linkedin": {
+      "title": "LinkedIn, Glassdoor и Indeed — деловая соцсеть и международный поиск работы в IT",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 20,
+          "file": "linkedin-domain.mrs",
+          "sha256": "39e235593898feb1f6dc263650fd1687879cf73fcb619eb6023d92d3dc8db8b9"
+        }
+      }
+    },
+    "discord_voice": {
+      "title": "Discord Voice — только голосовые серверы и звонки WebRTC / UDP (отдельно от чата)",
+      "group": "social",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1,
+          "file": "discord_voice-domain.mrs",
+          "sha256": "1ba18899164dfcc472549e9ccee9c5b2064cfd7350c806c2edfc828f5090700a"
+        },
+        "ipcidr": {
+          "rules": 457,
+          "file": "discord_voice-ipcidr.mrs",
+          "sha256": "f63096dd47773dc8abc148388ad0ad4875d0dd87cf5b80d4b1859d65aef307ca"
+        }
+      }
+    },
+    "games_all": {
+      "title": "Игры и игровые платформы (все) — Steam, Epic, Ubisoft, War Thunder, Battle.net, EA, Riot, Xbox, PSN",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1750,
+          "file": "games_all-domain.mrs",
+          "sha256": "158f427aa2cf4f2236e935cc10584b822b0c3a44d58734acd0010ec3ee8a4ca0"
+        },
+        "classical": {
+          "rules": 4,
+          "file": "games_all-classical.txt",
+          "sha256": "2ebad38a543ccdf8c5031e0cd44dc78dfb3dca09e354833f68c220a64d405577"
+        }
+      }
+    },
+    "steam": {
+      "title": "Steam — магазин, сообщество, инвентарь, чат и CDN загрузок Valve",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 52,
+          "file": "steam-domain.mrs",
+          "sha256": "baae5655e6dd1ddbca85edda068532ecef591dbeeadc9ae762b220117764f40e"
+        }
+      }
+    },
+    "epicgames": {
+      "title": "Epic Games — EGS, Fortnite, Unreal Engine, Rocket League и EasyAntiCheat",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 34,
+          "file": "epicgames-domain.mrs",
+          "sha256": "3a87796d5eb89241b57d06064478fe9199b4714d229e3c4315225d29bfa7a97b"
+        },
+        "classical": {
+          "rules": 3,
+          "file": "epicgames-classical.txt",
+          "sha256": "acc7d4cb3a1ffd4e8686c5e561d0311213cb9fc32ac3193a3106c354e915cd11"
+        }
+      }
+    },
+    "ubisoft": {
+      "title": "Ubisoft Connect (Uplay) — Rainbow Six Siege, Assassin's Creed, Far Cry, The Division и For Honor",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 57,
+          "file": "ubisoft-domain.mrs",
+          "sha256": "925ba5cab41a7c01a097928d4b380bc55c0d750537a747b762108f361b7b1f9e"
+        }
+      }
+    },
+    "warthunder": {
+      "title": "War Thunder и Gaijin — War Thunder, Enlisted, Crossout, CRSED, Star Conflict и Gaijin.Net",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 16,
+          "file": "warthunder-domain.mrs",
+          "sha256": "8298dba0f4e6592beddf4b15fa7d8e066aa03f3573185a86f1eb4ab3777f0e7e"
+        }
+      }
+    },
+    "blizzard": {
+      "title": "Battle.net (Activision Blizzard) — World of Warcraft, Overwatch 2, Diablo IV, Call of Duty и Hearthstone",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 67,
+          "file": "blizzard-domain.mrs",
+          "sha256": "dab4ede8ae94763ed0e7a198009d1b2df82a06e1ec9e4d966c6c2f0d1d3ef453"
+        }
+      }
+    },
+    "callofduty": {
+      "title": "Call of Duty и Demonware — Warzone, Black Ops 6, Modern Warfare II/III, CoD HQ и микропатчи",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 64,
+          "file": "callofduty-domain.mrs",
+          "sha256": "026550df03210611de4fa961f5d712bf34edc0cecfed63764ee749cb45f3ffb6"
+        },
+        "ipcidr": {
+          "rules": 738,
+          "file": "callofduty-ipcidr.mrs",
+          "sha256": "6f9f4c55dab27e391bdb42978a39a21676f98011246b33d6edf1843659927ca6"
+        }
+      }
+    },
+    "riot": {
+      "title": "Riot Games — Valorant, League of Legends, TFT, Riot Client и Vanguard",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 54,
+          "file": "riot-domain.mrs",
+          "sha256": "b7261fc009609dc80e55035454d6af17771348eafd9b3dcf263691e66212c2a0"
+        }
+      }
+    },
+    "origin": {
+      "title": "EA App (ex-Origin) — Apex Legends, Battlefield, EA Sports FC и The Sims",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 171,
+          "file": "origin-domain.mrs",
+          "sha256": "3fd73678b2a9088b2e23e42530c9633900a4fd5da43e6fdbfbbe3f320a627b80"
+        }
+      }
+    },
+    "consoles_all": {
+      "title": "Игровые приставки (все) — Xbox, PlayStation, Nintendo Switch / Switch 2 и VR-гарнитуры",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 282,
+          "file": "consoles_all-domain.mrs",
+          "sha256": "a441747258cb5f2bfe654f6d1e7707e18392dd71ec9e0ae07f4e9dee9923d4c0"
+        }
+      }
+    },
+    "xbox": {
+      "title": "Xbox Live и Game Pass — консоли Xbox, PC Game Pass, Cloud Gaming, вход Microsoft и Bethesda",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 76,
+          "file": "xbox-domain.mrs",
+          "sha256": "777bbc8840e952c58c67f5aae29e9de691c14dd235ec5c6fcd8a9bafe1b3e000"
+        }
+      }
+    },
+    "playstation": {
+      "title": "PlayStation Network (PSN) — PS5/PS4/PS Portal, Store, аккаунты Sony и подсети AS33353",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 31,
+          "file": "playstation-domain.mrs",
+          "sha256": "3d94e5aae2181a4e93e7b0dcbae35b00d358a60767e25405e83f1aeaf22fb315"
+        },
+        "ipcidr": {
+          "rules": 78,
+          "file": "playstation-ipcidr.mrs",
+          "sha256": "4cab9ec0866c571dadeb69248ad8cf259bcdd2182f51687ebde9deb4644f6018"
+        }
+      }
+    },
+    "nintendo": {
+      "title": "Nintendo Switch / Switch 2 — Nintendo eShop, Switch Online, NPLN и аккаунты Nintendo",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 139,
+          "file": "nintendo-domain.mrs",
+          "sha256": "3ccde84aa947315dfbcf7ff64838a7009b1562cf0ecced1a527e607d0aae4d80"
+        }
+      }
+    },
+    "handheld_consoles": {
+      "title": "Портативные приставки и эмуляторы — Steam Deck, ROG Ally, Legion Go, RetroArch и EmuDeck",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 51,
+          "file": "handheld_consoles-domain.mrs",
+          "sha256": "a40ed7d7ecfa9ed3494c408246662dd003595458c7d444ed5ea8f3957443d984"
+        }
+      }
+    },
+    "console_homebrew": {
+      "title": "Ретро-сети и Homebrew приставок — Pretendo, Wiimmfi, Insignia, Switch CFW, PS HEN и HShop",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 34,
+          "file": "console_homebrew-domain.mrs",
+          "sha256": "9768e386c776fb7be8faa22e164a87da9b631d3a755a1f062d8e77bdc80fe55b"
+        }
+      }
+    },
+    "gog": {
+      "title": "GOG и CD Projekt RED — лаунчер GOG Galaxy, Cyberpunk 2077, Ведьмак 3 и Gwent",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 14,
+          "file": "gog-domain.mrs",
+          "sha256": "3061f438c94784d1960bf88fab88c0ae3d0692beeea242dc24d394ce65e61493"
+        }
+      }
+    },
+    "wargaming": {
+      "title": "Wargaming — World of Tanks (EU/Global), World of Warships, WoT Blitz и WGC",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 15,
+          "file": "wargaming-domain.mrs",
+          "sha256": "5d1ef92f00ce626b664fd0ba5319416f6c69caa2e3dbc23ef330027d0519d786"
+        }
+      }
+    },
+    "hoyoverse": {
+      "title": "HoYoverse и Kuro Games — Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Wuthering Waves",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 45,
+          "file": "hoyoverse-domain.mrs",
+          "sha256": "1edbdb6c354b26c5dfb813939e25c67f1c4bacd2fd6f4bb7e6f963187c105bdd"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "hoyoverse-classical.txt",
+          "sha256": "5c39ab907bde2af6672901754086ae564022d20a905318306d399337f0606ec6"
+        }
+      }
+    },
+    "minecraft": {
+      "title": "Minecraft и моддинг — Mojang, CurseForge, Modrinth, NexusMods, PrismLauncher, Fabric и Forge",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 45,
+          "file": "minecraft-domain.mrs",
+          "sha256": "5a64e682b2d214abdfcefe181cb3e4f486f974fc36d607536958899395c03bf8"
+        }
+      }
+    },
+    "rockstar": {
+      "title": "Rockstar Games и 2K (Take-Two) — GTA V / Online, Red Dead Redemption 2, Social Club, FiveM и 2K",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 24,
+          "file": "rockstar-domain.mrs",
+          "sha256": "b9aa9211c831ec8a62a3aca1a35651144619f1913f18ef6d16aa854e8152e2fd"
+        }
+      }
+    },
+    "pubg": {
+      "title": "PUBG, THE FINALS, DayZ, VRChat, PoE, Warframe и античиты (BattlEye / EasyAntiCheat)",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 84,
+          "file": "pubg-domain.mrs",
+          "sha256": "5e44f9ba25e29e27b56891f6485151a1cc49875444298c699d04c74ab0358ef6"
+        }
+      }
+    },
+    "roblox": {
+      "title": "Roblox — игровая платформа, лаунчер, Roblox Studio и игровые серверы",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 52,
+          "file": "roblox-domain.mrs",
+          "sha256": "3408d3091096a99625d32865d68dd421357e743d4db64fe988451d1f42589bcd"
+        },
+        "ipcidr": {
+          "rules": 6,
+          "file": "roblox-ipcidr.mrs",
+          "sha256": "aa7fb1d6eb2402b1ebe0c0a2566eca21086bb567f84707031838946881f75995"
+        }
+      }
+    },
+    "supercell": {
+      "title": "Supercell — Brawl Stars, Clash Royale, Clash of Clans, Hay Day и mo.co",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 23,
+          "file": "supercell-domain.mrs",
+          "sha256": "0bcca74a2f31b60cebea33f1eb47e5f30dd12ab943662a1d59681fb2b6e9aa4c"
+        }
+      }
+    },
+    "escapefromtarkov": {
+      "title": "Escape from Tarkov — лаунчер, сайт, API профилей и серверы Battlestate Games",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 6,
+          "file": "escapefromtarkov-domain.mrs",
+          "sha256": "f33178b5c58250890bcacd05484e157af1c7f11111b1f781ea30a72dd6d33651"
+        }
+      }
+    },
+    "faceit": {
+      "title": "FACEIT — киберспортивная платформа CS2, античит и матчмейкинг",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 9,
+          "file": "faceit-domain.mrs",
+          "sha256": "0251af42afeda3862564327bac21e416120e7166d404556e5dea95ec3a8136ec"
+        }
+      }
+    },
+    "game_backends": {
+      "title": "Сетевые движки игр и голосовой чат — Photon Engine, Vivox Voice, Azure PlayFab и EOS",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 21,
+          "file": "game_backends-domain.mrs",
+          "sha256": "6cfdd88c0f29b61dbc2c50e487be207af5749930464f3b1a6af43e81528fd4b6"
+        }
+      }
+    },
+    "cs2_dota2": {
+      "title": "Valve Matchmaking — CS2, Dota 2, Deadlock и Team Fortress 2 (серверы матчей и SDR)",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 6,
+          "file": "cs2_dota2-domain.mrs",
+          "sha256": "f3f3feb1cb2fbd3507f01df09e46bcd0ce84933f7ce3e871eb9c213db484dcf7"
+        },
+        "ipcidr": {
+          "rules": 40,
+          "file": "cs2_dota2-ipcidr.mrs",
+          "sha256": "cd412088368bff87ba2344e83320d1633bff7bf4789d8ab504c622c3408ee039"
+        }
+      }
+    },
+    "survival_coop": {
+      "title": "Dead by Daylight, Rust, Hunt: Showdown, Helldivers 2, Palworld и кооп-выживачи",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 47,
+          "file": "survival_coop-domain.mrs",
+          "sha256": "af0f1190fa73e6d596396e120041148e2eb867c53a2cc5f5cf9b51efaf3ab6b0"
+        }
+      }
+    },
+    "mmorpg": {
+      "title": "MMORPG — Path of Exile 1 & 2, Guild Wars 2, Final Fantasy XIV, ESO, Albion Online и Black Desert",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 41,
+          "file": "mmorpg-domain.mrs",
+          "sha256": "49e5dd2536ecd4992f4c1680e942f0d7e8de5a284dc44b39b340d48590ad2f58"
+        }
+      }
+    },
+    "netease_tencent_games": {
+      "title": "Marvel Rivals, Delta Force, Once Human, Arena Breakout и Naraka (NetEase и Level Infinite)",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 102,
+          "file": "netease_tencent_games-domain.mrs",
+          "sha256": "65f6aa5d01797bfde4dc1ff71aeb1fede0bbb981c79d188dd2651fa0b36ba04d"
+        }
+      }
+    },
+    "japanese_publishers": {
+      "title": "Capcom, Bandai Namco, FromSoftware, SEGA, Square Enix и Konami — Elden Ring, Monster Hunter, RE",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 48,
+          "file": "japanese_publishers-domain.mrs",
+          "sha256": "4b98387c14117ab4732835221b68e0cf6874d8ab44ec86ca0cd6848f63e8fa89"
+        }
+      }
+    },
+    "fighting_racing": {
+      "title": "Файтинги и симрейсинг — Mortal Kombat 1 (WB Games), Tekken 8, Street Fighter 6, iRacing и Assetto Corsa",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 36,
+          "file": "fighting_racing-domain.mrs",
+          "sha256": "11a2400d363a9b54d7bc36887e61489cda61c4dfb1047670ca7764ec9cd8dfa9"
+        }
+      }
+    },
+    "strategy_sim": {
+      "title": "Стратегии и авиасимуляторы — Paradox (HOI4, Stellaris, Cities: Skylines), Civilization и MS Flight Simulator",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 111,
+          "file": "strategy_sim-domain.mrs",
+          "sha256": "bd57e83e5b77ed44cd629dcc0360c419646479c633dd1568a369db084a28dadb"
+        }
+      }
+    },
+    "meta_quest": {
+      "title": "VR-гарнитуры — Meta Quest, Pico VR, HTC Vive, Pimax и Virtual Desktop",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 36,
+          "file": "meta_quest-domain.mrs",
+          "sha256": "7d87aa56443ddd3f9e95169ba91313ca41811d23583bc831efc18e7a11e23a6c"
+        }
+      }
+    },
+    "chess_boardgames": {
+      "title": "Шахматы, настолки и викторины — Chess.com, Lichess, GeoGuessr, D&D Beyond, Roll20 и BoardGameArena",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 31,
+          "file": "chess_boardgames-domain.mrs",
+          "sha256": "8dc5cac6ab2188c70ea6ca44a6814b2aeb9e4aec7d29d11ad04e2f7aca441c42"
+        }
+      }
+    },
+    "gaming_mods_stats": {
+      "title": "Менеджеры модов, оверлеи и стат-трекеры — Thunderstore, Overwolf, Wand, Tracker.gg, OP.GG и HLTV",
+      "group": "gaming",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 71,
+          "file": "gaming_mods_stats-domain.mrs",
+          "sha256": "d5eb3662faeff1feac91e61e642b411f30a2cc6087dd6737231663d4452e4f75"
+        }
+      }
+    },
+    "apple": {
+      "title": "Apple — App Store, iCloud, обновления iOS/macOS, Apple Music, TV+ и Intelligence",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 1429,
+          "file": "apple-domain.mrs",
+          "sha256": "fd7ce2df482f58a2e1f43e1f56ce8b2bd76f15e54a70c6acd9d02af929e273c6"
+        }
+      }
+    },
+    "microsoft": {
+      "title": "Microsoft — Windows Update, Office 365, OneDrive, Xbox Live, Teams и Azure",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 640,
+          "file": "microsoft-domain.mrs",
+          "sha256": "dd3c457e5a0677914a48d556cd86ddf7871249a2aa902c8f90a2fcc484f555a1"
+        },
+        "classical": {
+          "rules": 3,
+          "file": "microsoft-classical.txt",
+          "sha256": "de84254da22338b5de05e37052b16e8df3024f0d4716ac28ec08be00650f8c5b"
+        }
+      }
+    },
+    "google_play": {
+      "title": "Google Play — магазин приложений Android, обновления и APK-серверы (gvt1/gvt2)",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 26,
+          "file": "google_play-domain.mrs",
+          "sha256": "3d77c509dfb9675a3221a3f777eb0e00d56b62636a7a6e2381b2b78557508cb7"
+        },
+        "classical": {
+          "rules": 2,
+          "file": "google_play-classical.txt",
+          "sha256": "9550293727ae54248bf6623a0adbd9d17d6e61df0c19aa559307cc195bd1cfc5"
+        }
+      }
+    },
+    "github": {
+      "title": "GitHub — репозитории, GitHub Actions, Packages, Pages, Raw и Gist",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 60,
+          "file": "github-domain.mrs",
+          "sha256": "84d3d412a602291ccdc7958465533c796925efeda0725c64e20a85216ce5031f"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "github-classical.txt",
+          "sha256": "4dee30b33a68f047577309c7d1ba3a9561087220944bc41724be2b5d48c1e8ac"
+        }
+      }
+    },
+    "docker": {
+      "title": "Docker — Docker Hub, реестр образов (registry-1.docker.io) и пакеты",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 8,
+          "file": "docker-domain.mrs",
+          "sha256": "7dd5595119836ad0c5e3a8d1f567ddebbf892d77650d3a1edb25314ebc8a4a1a"
+        }
+      }
+    },
+    "hodca": {
+      "title": "Центры сертификации (CA) — проверка SSL/TLS (OCSP / CRL): DigiCert, Sectigo, Let's Encrypt",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 130,
+          "file": "hodca-domain.mrs",
+          "sha256": "98540806efdaff70b01a0d8e6c1eda1fe63ad2a517d166e10aee718a6cfc6470"
+        }
+      }
+    },
+    "jetbrains": {
+      "title": "JetBrains, Android Studio и Gradle — IDE (IntelliJ, PyCharm, WebStorm, RustRover), плагины и SDK",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 34,
+          "file": "jetbrains-domain.mrs",
+          "sha256": "d3768b8fa050c2d65c34c49b8579c85305c39ff6249a18c5710753fc2bcff136"
+        }
+      }
+    },
+    "gitlab_notion": {
+      "title": "GitLab, Atlassian (Jira, Confluence, Trello), Notion, Miro и Linear — таск-трекеры и DevOps",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 53,
+          "file": "gitlab_notion-domain.mrs",
+          "sha256": "3d865699d0cfbb4ba5894784df16a44fd3a4087d72c4d9ef68194f0fb135a54d"
+        }
+      }
+    },
+    "figma_adobe": {
+      "title": "Figma, Canva, Adobe Creative Cloud, Framer и Webflow — дизайн, вёрстка, 3D и фотостоки",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 175,
+          "file": "figma_adobe-domain.mrs",
+          "sha256": "5a6323f0cc98dd1703e56ab21541c606516bf13c40ed694b2641e0769b2025fe"
+        }
+      }
+    },
+    "pkg_registries": {
+      "title": "Пакетные менеджеры и реестры — HashiCorp (Terraform), npm, PyPI, Crates.io, Go, Brew, OpenWrt",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 65,
+          "file": "pkg_registries-domain.mrs",
+          "sha256": "ff0dac69f4c1c8190551f4b3565423c677db0f80ab58c0600cc567a888a892d7"
+        }
+      }
+    },
+    "paas_db": {
+      "title": "PaaS, хостинг-платформы и облачные БД — Vercel, Supabase, Fly.io, Render, Netlify, Heroku, MongoDB, Redis",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 74,
+          "file": "paas_db-domain.mrs",
+          "sha256": "514e0db2cfcac5d2db99b2af705cecc03a6f3649ffcb4e0a555b5eb85224a615"
+        }
+      }
+    },
+    "google_services": {
+      "title": "Сервисы Google (Почта, Диск, Документы, Карты, Переводчик, Календарь — без YouTube и Gemini)",
+      "group": "tech",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 818,
+          "file": "google_services-domain.mrs",
+          "sha256": "5f7d98656d8c65e24b35190833c52103ec5072a5d55c3c7711ff17e16b85955f"
+        },
+        "classical": {
+          "rules": 2,
+          "file": "google_services-classical.txt",
+          "sha256": "9550293727ae54248bf6623a0adbd9d17d6e61df0c19aa559307cc195bd1cfc5"
+        }
+      }
+    },
+    "captcha_auth": {
+      "title": "Капчи и единый вход (SSO) — Cloudflare Turnstile, Google reCAPTCHA, hCaptcha, Arkose Labs и Auth0",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 26,
+          "file": "captcha_auth-domain.mrs",
+          "sha256": "06a992f77cab41009fc17e60420f870b7c9794207824cc5651419d1f40038273"
+        }
+      }
+    },
+    "cloud_gaming_remote": {
+      "title": "Облачный гейминг и удалённый рабочий стол — GeForce NOW, Boosteroid, Parsec, TeamViewer, AnyDesk и RustDesk",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 93,
+          "file": "cloud_gaming_remote-domain.mrs",
+          "sha256": "e7f4ba8ed6d4a221a7a63127313082df5acc9110deb072bf4133269c38e0a99a"
+        }
+      }
+    },
+    "cloud_storage": {
+      "title": "Облачные хранилища и файлообменники — MEGA, Dropbox, WeTransfer, Pixeldrain, GoFile, Catbox и MediaFire",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 94,
+          "file": "cloud_storage-domain.mrs",
+          "sha256": "d2a2a4b275cdc98845e37fa8afa82c640cd4edbd0d173f4e644b5ffa98c75d19"
+        },
+        "classical": {
+          "rules": 3,
+          "file": "cloud_storage-classical.txt",
+          "sha256": "de84254da22338b5de05e37052b16e8df3024f0d4716ac28ec08be00650f8c5b"
+        }
+      }
+    },
+    "gamedev_3d": {
+      "title": "3D-графика, CAD и геймдев — Unity Hub, Autodesk, Blender, Chaos (V-Ray/Corona), Maxon, ArtStation и Fab",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 610,
+          "file": "gamedev_3d-domain.mrs",
+          "sha256": "c32ae6681357baa419d24a2281eb232be82d9611adbf64ea769394721b88bd23"
+        }
+      }
+    },
+    "security_passwords": {
+      "title": "Менеджеры паролей, защищённая почта и антивирусы — Bitwarden, 1Password, Proton, VirusTotal и Malwarebytes",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 106,
+          "file": "security_passwords-domain.mrs",
+          "sha256": "7cb77bbcdfbf0747241abe5bb88ed4a15d0047c2337d0930e7103616fe7185df"
+        }
+      }
+    },
+    "smarthome_iot": {
+      "title": "Умный дом и 3D-печать — Home Assistant, HACS, Bambu Lab, Tuya (Smart Life), Aqara и Roborock",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 54,
+          "file": "smarthome_iot-domain.mrs",
+          "sha256": "7593dbc91c7a7c5fd56db07ea41cab1322ff03076fbaf9d759caf387942729df"
+        }
+      }
+    },
+    "smarttv_apps": {
+      "title": "Smart TV: Samsung Tizen и LG webOS — активация Smart Hub, смена региона и магазины приложений ТВ",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 48,
+          "file": "smarttv_apps-domain.mrs",
+          "sha256": "f633794608f9d49aac53eacaa6b3549f8cf1ee80d7593937926adf7f7e64de41"
+        }
+      }
+    },
+    "tv_boxes": {
+      "title": "ТВ-приставки и медиаплееры — Apple TV, Android TV, NVIDIA Shield, Fire TV и Roku",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 43,
+          "file": "tv_boxes-domain.mrs",
+          "sha256": "2dfe8ff3148f813a6eb1714966fabb408b229709f000012ddc2fc6069f5d7a09"
+        }
+      }
+    },
+    "smart_cars": {
+      "title": "Умные автомобили и электрокары — LiXiang (Li Auto), Zeekr, BYD, Voyah, Geely, Xiaomi Auto, Tesla и BMW",
+      "group": "tech",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 826,
+          "file": "smart_cars-domain.mrs",
+          "sha256": "9eafc3423b207b8fa033e542752751215f47789ffa8bf9b7a46be8bdba3fd914"
+        }
+      }
+    },
+    "linux_repos": {
+      "title": "Репозитории и пакеты Linux — Flathub, Snapcraft, Ubuntu PPA (Launchpad), Arch AUR, Proxmox, RedHat и Fedora",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 50,
+          "file": "linux_repos-domain.mrs",
+          "sha256": "f5443c7298e28aefa05ad8e680003286c84905d0cbf4aa16cd1a5eed86f94778"
+        }
+      }
+    },
+    "cdn_web_assets": {
+      "title": "Веб-CDN, шрифты и статика — jsDelivr, cdnjs, unpkg, Google Fonts, esm.sh",
+      "group": "tech",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 20,
+          "file": "cdn_web_assets-domain.mrs",
+          "sha256": "0b9b3ed2a02b3b18b3ac5bbe83794c2e5cea3164c1923e743847948d8d27c053"
+        }
+      }
+    },
+    "cloudflare": {
+      "title": "Cloudflare — IPv4/IPv6-подсети глобальной сети CDN и защиты от DDoS",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 22,
+          "file": "cloudflare-ipcidr.mrs",
+          "sha256": "32357c489f9c6c84b8c8d8c3be60f6b586af26281821e61535f24de25e743e78"
+        }
+      }
+    },
+    "cloudfront": {
+      "title": "Amazon CloudFront — IP-подсети глобальной CDN-сети AWS",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 217,
+          "file": "cloudfront-ipcidr.mrs",
+          "sha256": "1cad2c6aeece93d95fa8724e6432b74f34e749587747a0ae5667ec26d7107e48"
+        }
+      }
+    },
+    "fastly": {
+      "title": "Fastly CDN — домены и инфраструктура сети доставки контента Fastly",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 9,
+          "file": "fastly-domain.mrs",
+          "sha256": "f05772e353d57fe95e1486f26d5488645c513e51c93c9e52b69758041edb94c5"
+        },
+        "ipcidr": {
+          "rules": 687,
+          "file": "fastly-ipcidr.mrs",
+          "sha256": "5dc193786166a4a8f657b88b20e1a558ce073bc5feec087ce937e40a04a37fe9"
+        }
+      }
+    },
+    "hetzner": {
+      "title": "Hetzner — IP-подсети датацентров Hetzner (Германия, Финляндия, США и Сингапур)",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 95,
+          "file": "hetzner-ipcidr.mrs",
+          "sha256": "0523f9fd11f4eef6a6773fde5f76caab40a17c6e500f4c00dfe01f12401fc3d6"
+        }
+      }
+    },
+    "ovh": {
+      "title": "OVHcloud — IP-подсети европейских датацентров OVH",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 752,
+          "file": "ovh-ipcidr.mrs",
+          "sha256": "ab99520b77fa8f8ba0eadb09b6eedd4886c0a9245ce75ac9b63f62a6e79944e4"
+        }
+      }
+    },
+    "digitalocean": {
+      "title": "DigitalOcean — IP-подсети облачного хостинга DigitalOcean",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 195,
+          "file": "digitalocean-ipcidr.mrs",
+          "sha256": "50af595818a170256a080dd048942dd8fca115ea188dbcca20da2c28f7fb59d9"
+        }
+      }
+    },
+    "speedtest": {
+      "title": "Speedtest и проверка IP — Ookla Speedtest, Fast.com, 2ip, Whoer, BrowserLeaks и Ping.pe",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 50,
+          "file": "speedtest-domain.mrs",
+          "sha256": "2b901271c10e8a1d68df15ba8622a28380e95e879c04da86bb1b85f838ba7240"
+        },
+        "classical": {
+          "rules": 1,
+          "file": "speedtest-classical.txt",
+          "sha256": "00e7869862033033ddc2d4389ffa2f9dfb697a8eca496a509e66b6d3abfcea18"
+        }
+      }
+    },
+    "doh_dot_dns": {
+      "title": "Публичные шифрованные DNS (DoH / DoT) — Cloudflare 1.1.1.1, Google 8.8.8.8, Quad9, AdGuard и NextDNS",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 3581,
+          "file": "doh_dot_dns-domain.mrs",
+          "sha256": "4a1f02204e6431752121aa26e2fb209341db4df6f9b84101ba09bec6871ddd23"
+        },
+        "ipcidr": {
+          "rules": 54,
+          "file": "doh_dot_dns-ipcidr.mrs",
+          "sha256": "504534738d18ea193d36555280608dac79267dd1ed3e67c8817e219569d974a3"
+        }
+      }
+    },
+    "vps_clouds": {
+      "title": "Облачные хостинги (VPS) — IP-подсети Oracle Cloud, Vultr, Linode (Akamai), Scaleway и GCore",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 3178,
+          "file": "vps_clouds-ipcidr.mrs",
+          "sha256": "d4b051ebf4f4f629bc2ea38dbaa3256bcfce5cb5bd18f36a4f6a002471d7bfe7"
+        }
+      }
+    },
+    "aws": {
+      "title": "Amazon Web Services (AWS) — официальные IP-подсети облака AWS (EC2, S3, без CloudFront)",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 4755,
+          "file": "aws-ipcidr.mrs",
+          "sha256": "809642609d5bf9fa9f6ae5c3231ec26db71be2806f5910d57b838fe38bea9d00"
+        }
+      }
+    },
+    "gcp": {
+      "title": "Google Cloud Platform (GCP) — официальные IP-подсети облака Google Cloud",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 748,
+          "file": "gcp-ipcidr.mrs",
+          "sha256": "c2df147fb733ecf9eec3e57c244c258108698a381a4023e2d6d6707db5c87815"
+        }
+      }
+    },
+    "akamai": {
+      "title": "Akamai CDN — официальные BGP-подсети сети доставки контента Akamai (AS20940 / AS16625)",
+      "group": "infra",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 155,
+          "file": "akamai-ipcidr.mrs",
+          "sha256": "e45739e18d300593035c96ae0058d25bb3553075c8f04dc7fdebd356b819eb2d"
+        }
+      }
+    },
+    "crypto": {
+      "title": "Криптовалюты и Web3 — Bybit, Binance, OKX, Bitget, BingX, TradingView, CoinMarketCap и TON",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 299,
+          "file": "crypto-domain.mrs",
+          "sha256": "65d63a9d97853e43293450a433a0b0949964f66640e0d5f36f4a996046fb97af"
+        }
+      }
+    },
+    "paypal_fintech": {
+      "title": "PayPal, Wise, Revolut и Stripe — международные платёжные системы, необанки и инвестиции",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 298,
+          "file": "paypal_fintech-domain.mrs",
+          "sha256": "df0619f1de5092f8a970105936666b16b34941cd578c39037c9de03d82642ad1"
+        }
+      }
+    },
+    "news": {
+      "title": "СМИ и новости — зарубежные и независимые информационные издания и медиа",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 302,
+          "file": "news-domain.mrs",
+          "sha256": "01fe3c8017c831e00a64e1fac5662765ead016d674185a92af805936ded62c17"
+        }
+      }
+    },
+    "torrent": {
+      "title": "Торренты и трекеры — RuTracker, Rutor, NNM-Club, Kinozal, LostFilm, Nyaa",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 423,
+          "file": "torrent-domain.mrs",
+          "sha256": "f3e2d61abd034105e7fbe62e1efef4384dbcdca54d24a6da903dbbeb9e6e295f"
+        }
+      }
+    },
+    "tor": {
+      "title": "Tor и анонимайзеры — проект Tor, мосты, I2P, Freenet и Psiphon",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 13,
+          "file": "tor-domain.mrs",
+          "sha256": "3997ae5f25e233443cd980185fbdbdfc2d1ce25ff82637b333c8c1daf8ef309f"
+        }
+      }
+    },
+    "porn": {
+      "title": "Сайты 18+ (Adult) — Pornhub, XVideos, xHamster, Chaturbate",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 6518,
+          "file": "porn-domain.mrs",
+          "sha256": "6ee19683e56039901e609c5d025e953024274e4eb0ede7fb78c59dd3c6506ff1"
+        },
+        "classical": {
+          "rules": 140,
+          "file": "porn-classical.txt",
+          "sha256": "4f35802887f660493fb0adae87567e460e28c985bbaaedd6e4df8a494fdba316"
+        }
+      }
+    },
+    "travel_booking": {
+      "title": "Путешествия, отели и авиабилеты — Booking.com, Airbnb, TripAdvisor, Skyscanner, Agoda и Flightradar24",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 121,
+          "file": "travel_booking-domain.mrs",
+          "sha256": "7a805f47249c699854997f607daacb44660c31a14f1f1843317f724062bf9973"
+        }
+      }
+    },
+    "shopping_global": {
+      "title": "Зарубежный шопинг и маркетплейсы — iHerb, Amazon, eBay, Poizon (Dewu), StockX, Farfetch, ASOS и IKEA",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 776,
+          "file": "shopping_global-domain.mrs",
+          "sha256": "656d97af5742cd8178a055f374adcfd247079672509083bae4a2de820e7034ff"
+        }
+      }
+    },
+    "edtech_learning": {
+      "title": "Обучение, курсы и IT-платформы — Coursera, Udemy, Quizlet, Duolingo, LeetCode, Kaggle и edX",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 59,
+          "file": "edtech_learning-domain.mrs",
+          "sha256": "2d1f87f9c24eb768f4204b9084e0ab509094c3e7a0630fd475e4d38126be6f46"
+        }
+      }
+    },
+    "freelance_remote": {
+      "title": "Фриланс и удалённая работа за рубежом — Upwork, Fiverr, Freelancer, Toptal, Deel и Payoneer",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 36,
+          "file": "freelance_remote-domain.mrs",
+          "sha256": "7779417c15c69fd418116f70e9d42a3bc22927affe7a40f1870bbb3d4c11f3da"
+        }
+      }
+    },
+    "sports_fitness": {
+      "title": "Спорт, велотрекеры и фитнес — Strava, Garmin Connect, Zwift, Komoot, Flashscore, F1 TV и UFC",
+      "group": "other",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 52,
+          "file": "sports_fitness-domain.mrs",
+          "sha256": "266dcd8425988b0f81684a503b528085973a04205fc6acc6f012c818951e5d72"
+        }
+      }
+    },
+    "ads_hagezi_pro": {
+      "title": "Реклама и трекеры (Hagezi Pro) — блокировка рекламы, аналитики и фишинга",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 234063,
+          "file": "ads_hagezi_pro-domain.mrs",
+          "sha256": "b5f8f3b84447bf6ec5b42cb995880a31dc8db9cc4178aae0c0be9f075918c17c"
+        }
+      }
+    },
+    "android_ads_block": {
+      "title": "Реклама в играх и приложениях Android (Block) — AdMob, Unity Ads, AppLovin, IronSource, Яндекс и MyTarget",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 241976,
+          "file": "android_ads_block-domain.mrs",
+          "sha256": "ec061cfbc35c0e119dde794b1f90c9ec79136d3d2f7455d6af7154a7ee927f0b"
+        }
+      }
+    },
+    "win_spy": {
+      "title": "Телеметрия Windows (Block) — домены слежки, диагностики и рекламы Microsoft",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 542,
+          "file": "win_spy-domain.mrs",
+          "sha256": "f87f8ebee7599162b57750668040134297e8f1dc4fce8d6725e17bcaebde97cf"
+        }
+      }
+    },
+    "xiaomi_smarttv_ads": {
+      "title": "Реклама Xiaomi HyperOS/MIUI и Smart TV (Block) — баннеры в телефонах Xiaomi и ТВ Samsung / LG",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 1091,
+          "file": "xiaomi_smarttv_ads-domain.mrs",
+          "sha256": "4260e6b1de873dd726072e05f055f4fcb4735e4800d64f697d6adf5cd15ac0de"
+        }
+      }
+    },
+    "gambling_block": {
+      "title": "Казино, букмекеры и слоты (Block) — блокировка 1xBet, Stake, Melbet, Vulkan, Pin-Up и азартных игр",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 111538,
+          "file": "gambling_block-domain.mrs",
+          "sha256": "5aeaf7522b4831789317b756e4524aece4f4b5fc5c9f955ed6dde9938cb608d3"
+        }
+      }
+    },
+    "phishing_malware_block": {
+      "title": "Фишинг, скам, крипто-дрейнеры и вредоносные сайты (Block) — защита без поломки кэшбэка",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 125771,
+          "file": "phishing_malware_block-domain.mrs",
+          "sha256": "abf4218884d2f7331e0e96678347d140e6b1aed5e1caecae97db766733633bf1"
+        }
+      }
+    },
+    "telemetry_mobile_block": {
+      "title": "Телеметрия Apple, Android, Huawei/Realme и мобильных SDK (Block) — AppsFlyer, Adjust, Branch и стучалки ОС",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 1691,
+          "file": "telemetry_mobile_block-domain.mrs",
+          "sha256": "04bb8bceeabf06b1fbf3f5a42907c17ee650bd219b5906e8d1ce01cbb209dc44"
+        }
+      }
+    },
+    "et_spamhaus_block": {
+      "title": "Emerging Threats, Spamhaus DROP и FireHOL Level 2 (Block) — базовая IP-защита от ботнетов и угона подсетей",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "ipcidr": {
+          "rules": 19054,
+          "file": "et_spamhaus_block-ipcidr.mrs",
+          "sha256": "41209951ec6df7106313fb3e0b949f88c95fc03e0090d9b36b1eaa17c709c3b2"
+        }
+      }
+    },
+    "hagezi_tif_ip_block": {
+      "title": "HaGeZi Threat Intelligence IP и FireHOL Webclient (Block) — IP-адреса вредоносного ПО, C2 и фишинга",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "ipcidr": {
+          "rules": 30322,
+          "file": "hagezi_tif_ip_block-ipcidr.mrs",
+          "sha256": "8c58e98d4db53266059d607c6356253e35aa1076ee6ef47e9db5ecac9b266a71"
+        }
+      }
+    },
+    "botnet_attackers_ip_block": {
+      "title": "IPsum, CINS Army, FireHOL Abusers и GreenSnow (Block) — активные ботнеты, сканеры уязвимостей и брутфорс-узлы",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "ipcidr": {
+          "rules": 24884,
+          "file": "botnet_attackers_ip_block-ipcidr.mrs",
+          "sha256": "2624404df902a3154767ee70e2962ef14d6e86d44317d8e64cb868be7a5aa37e"
+        }
+      }
+    },
+    "ads_hagezi_light": {
+      "title": "Реклама и трекеры (Hagezi Light) — облегчённый список фильтрации для слабых роутеров",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 90497,
+          "file": "ads_hagezi_light-domain.mrs",
+          "sha256": "83138857cc477ff25e8ad87c4db05c70e95d860acec5900aa4a4fe3e2726fe2f"
+        }
+      }
+    },
+    "oisd_big": {
+      "title": "Реклама и трекеры (OISD Big) — сбалансированная фильтрация с минимумом ложных срабатываний",
+      "group": "block",
+      "recommended_action": "block",
+      "providers": {
+        "domain": {
+          "rules": 213731,
+          "file": "oisd_big-domain.mrs",
+          "sha256": "37d380b97df532aa73856d7d20328fcea067935577ac1c42620f9c988e8f1698"
+        }
+      }
+    },
+    "google_meet": {
+      "title": "Google Meet — видеоконференции и медиа-серверы",
+      "group": "internal",
+      "recommended_action": "proxy",
+      "providers": {
+        "domain": {
+          "rules": 8,
+          "file": "google_meet-domain.mrs",
+          "sha256": "de6caead740c2f7297aec2a1778c4bc8f7a3ee167782807571d8db77fb695363"
+        },
+        "ipcidr": {
+          "rules": 6,
+          "file": "google_meet-ipcidr.mrs",
+          "sha256": "9e6a8d42b1b91771e9905d454125da4ad944a072a958e65943aa1606365cf0b1"
+        }
+      }
+    },
+    "geosite_ru": {
+      "title": "GeoSite RU — все домены российского сегмента",
+      "group": "internal",
+      "recommended_action": "direct",
+      "providers": {
+        "domain": {
+          "rules": 862,
+          "file": "geosite_ru-domain.mrs",
+          "sha256": "aed09f2ad94a1581a8433513c111682b948cc135d6994974c4371f79535ffaad"
+        }
+      }
+    },
+    "geoip_ru": {
+      "title": "GeoIP RU — IPv4/IPv6 подсети Российской Федерации",
+      "group": "internal",
+      "recommended_action": "direct",
+      "providers": {
+        "ipcidr": {
+          "rules": 25473,
+          "file": "geoip_ru-ipcidr.mrs",
+          "sha256": "1e2a90fa627b7547e08eb2185133b2f511aa32c1eb6c3af15de02932eb6eacb3"
+        }
+      }
+    },
+    "geoip_us": {
+      "title": "GeoIP US — IPv4/IPv6 подсети США",
+      "group": "internal",
+      "recommended_action": "proxy",
+      "providers": {
+        "ipcidr": {
+          "rules": 250137,
+          "file": "geoip_us-ipcidr.mrs",
+          "sha256": "f71dbc2e3f5ab5e4b768715b7fe00f00298d5799f676071c97c5f9da9aa106cc"
+        }
+      }
+    },
+    "geoip_cn": {
+      "title": "GeoIP CN — IPv4/IPv6 подсети Китая",
+      "group": "internal",
+      "recommended_action": "direct",
+      "providers": {
+        "ipcidr": {
+          "rules": 5424,
+          "file": "geoip_cn-ipcidr.mrs",
+          "sha256": "f4c2b73e2dc0b278aec117fa6a40047d5a3816b6d5e7d63e7ebcfa6a501fcb27"
+        }
+      }
+    }
+  }
+}
