@@ -1,0 +1,1 @@
+DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
